@@ -1,117 +1,117 @@
 {
-  "fetchedAt": "2026-11-29T02:18:25.475Z",
+  "fetchedAt": "2026-11-29T12:12:30.668Z",
   "prices": {
     "금은화": {
-      "price": 70000,
-      "lowestQty": 439,
-      "depthPrice": 70000,
-      "stock": 55688,
-      "listed": 25,
-      "at": "2026-11-29 11:18 KST"
+      "price": 66999,
+      "lowestQty": 128,
+      "depthPrice": 66999,
+      "stock": 10131,
+      "listed": 10,
+      "at": "2026-11-29 21:12 KST"
     },
     "백복령": {
-      "price": 60000,
-      "lowestQty": 2640,
-      "depthPrice": 60000,
-      "stock": 27103,
-      "listed": 9,
-      "at": "2026-11-29 11:18 KST"
+      "price": 54000,
+      "lowestQty": 660,
+      "depthPrice": 54000,
+      "stock": 33880,
+      "listed": 16,
+      "at": "2026-11-29 21:12 KST"
     },
     "만년초": {
-      "price": 85000,
-      "lowestQty": 880,
-      "depthPrice": 85000,
-      "stock": 31935,
-      "listed": 22,
-      "at": "2026-11-29 11:18 KST"
+      "price": 72000,
+      "lowestQty": 242,
+      "depthPrice": 72000,
+      "stock": 55146,
+      "listed": 30,
+      "at": "2026-11-29 21:12 KST"
     },
     "천상초": {
-      "price": 83000,
-      "lowestQty": 1334,
-      "depthPrice": 83000,
-      "stock": 34172,
-      "listed": 20,
-      "at": "2026-11-29 11:18 KST"
+      "price": 73000,
+      "lowestQty": 132,
+      "depthPrice": 73000,
+      "stock": 33274,
+      "listed": 23,
+      "at": "2026-11-29 21:12 KST"
     },
     "익모초": {
-      "price": 86000,
-      "lowestQty": 1583,
-      "depthPrice": 86000,
-      "stock": 10544,
-      "listed": 17,
-      "at": "2026-11-29 11:18 KST"
+      "price": 80500,
+      "lowestQty": 36,
+      "depthPrice": 80500,
+      "stock": 12400,
+      "listed": 23,
+      "at": "2026-11-29 21:12 KST"
     },
     "착금감록초": {
-      "price": 69000,
-      "lowestQty": 7,
-      "depthPrice": 69500,
-      "stock": 9096,
-      "listed": 15,
-      "at": "2026-11-29 11:18 KST"
+      "price": 54000,
+      "lowestQty": 542,
+      "depthPrice": 54000,
+      "stock": 6165,
+      "listed": 16,
+      "at": "2026-11-29 21:12 KST"
     },
     "설삼": {
-      "price": 93000,
-      "lowestQty": 33,
-      "depthPrice": 93000,
-      "stock": 35227,
-      "listed": 18,
-      "at": "2026-11-29 11:18 KST"
+      "price": 85555,
+      "lowestQty": 132,
+      "depthPrice": 85555,
+      "stock": 39941,
+      "listed": 24,
+      "at": "2026-11-29 21:12 KST"
     },
     "바람꽃": {
-      "price": 90000,
-      "lowestQty": 1,
-      "depthPrice": 98000,
-      "stock": 10948,
-      "listed": 10,
-      "at": "2026-11-29 11:18 KST"
+      "price": 95000,
+      "lowestQty": 35,
+      "depthPrice": 95000,
+      "stock": 10450,
+      "listed": 11,
+      "at": "2026-11-29 21:12 KST"
     },
     "동자삼": {
-      "price": 80000,
-      "lowestQty": 2,
-      "depthPrice": 110000,
-      "stock": 4702,
-      "listed": 12,
-      "at": "2026-11-29 11:18 KST"
+      "price": 115000,
+      "lowestQty": 223,
+      "depthPrice": 115000,
+      "stock": 9552,
+      "listed": 10,
+      "at": "2026-11-29 21:12 KST"
     },
     "화염초": {
-      "price": 30000,
-      "lowestQty": 35,
-      "depthPrice": 30000,
-      "stock": 18288,
+      "price": 40000,
+      "lowestQty": 66,
+      "depthPrice": 40000,
+      "stock": 16422,
       "listed": 21,
-      "at": "2026-11-29 11:18 KST"
+      "at": "2026-11-29 21:12 KST"
     },
     "태양초": {
-      "price": 90000,
-      "lowestQty": 35,
-      "depthPrice": 90000,
-      "stock": 28309,
+      "price": 95000,
+      "lowestQty": 33,
+      "depthPrice": 95000,
+      "stock": 27384,
       "listed": 19,
-      "at": "2026-11-29 11:18 KST"
+      "at": "2026-11-29 21:12 KST"
     },
     "설련화": {
-      "price": 110000,
-      "lowestQty": 40,
-      "depthPrice": 110000,
-      "stock": 27284,
-      "listed": 20,
-      "at": "2026-11-29 11:18 KST"
+      "price": 108000,
+      "lowestQty": 620,
+      "depthPrice": 108000,
+      "stock": 35512,
+      "listed": 29,
+      "at": "2026-11-29 21:12 KST"
     },
     "황금연꽃": {
       "price": 100000,
-      "lowestQty": 1,
-      "depthPrice": 110000,
-      "stock": 10290,
-      "listed": 15,
-      "at": "2026-11-29 11:18 KST"
+      "lowestQty": 22,
+      "depthPrice": 100000,
+      "stock": 10335,
+      "listed": 18,
+      "at": "2026-11-29 21:12 KST"
     },
     "백련초": {
-      "price": 99000,
-      "lowestQty": 105,
-      "depthPrice": 99000,
-      "stock": 12628,
-      "listed": 16,
-      "at": "2026-11-29 11:18 KST"
+      "price": 90000,
+      "lowestQty": 30,
+      "depthPrice": 90000,
+      "stock": 15729,
+      "listed": 22,
+      "at": "2026-11-29 21:12 KST"
     }
   }
 }
