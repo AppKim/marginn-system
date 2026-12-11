@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-11T04:30:30.023Z",
-  "fetchedAtKst": "2026-12-11 13:30 KST",
+  "fetchedAt": "2026-12-11T04:47:27.262Z",
+  "fetchedAtKst": "2026-12-11 13:47 KST",
   "server": 3,
   "rows": [
     {
@@ -8,34 +8,34 @@
       "place": "륭산",
       "cost": 100000,
       "expected": 40,
-      "price": 40000,
-      "revenue": 1600000,
-      "margin": 1500000,
+      "price": 45000,
+      "revenue": 1800000,
+      "margin": 1700000,
       "verified": "Y",
       "note": "",
-      "depth": 40000,
-      "stock": 32935,
-      "lowestQty": 160,
+      "depth": 45000,
+      "stock": 32381,
+      "lowestQty": 1772,
       "usage": "백색가루 재료 (연금술사 25레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%EA%B8%88%EC%9D%80%ED%99%94&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "백복령",
       "place": "한라산",
       "cost": 100000,
       "expected": 40,
-      "price": 94000,
-      "revenue": 3760000,
-      "margin": 3660000,
+      "price": 91000,
+      "revenue": 3640000,
+      "margin": 3540000,
       "verified": "Y",
       "note": "",
-      "depth": 94000,
-      "stock": 21829,
-      "lowestQty": 2724,
+      "depth": 91000,
+      "stock": 23237,
+      "lowestQty": 1408,
       "usage": "백색가루 재료 (연금술사 25레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%EB%B0%B1%EB%B3%B5%EB%A0%B9&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "만년초",
@@ -52,7 +52,7 @@
       "lowestQty": 1038,
       "usage": "금색가루 재료 (연금술사 45레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%EB%A7%8C%EB%85%84%EC%B4%88&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "천상초",
@@ -69,24 +69,24 @@
       "lowestQty": 264,
       "usage": "금색가루 재료 (연금술사 45레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%EC%B2%9C%EC%83%81%EC%B4%88&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "익모초",
       "place": "대관령",
       "cost": 500000,
       "expected": 30,
-      "price": 75000,
-      "revenue": 2250000,
-      "margin": 1750000,
+      "price": 74000,
+      "revenue": 2220000,
+      "margin": 1720000,
       "verified": "Y",
       "note": "",
-      "depth": 75000,
-      "stock": 33176,
-      "lowestQty": 495,
+      "depth": 74000,
+      "stock": 37357,
+      "lowestQty": 93,
       "usage": "푸른색가루 재료 (연금술사 80레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%EC%9D%B5%EB%AA%A8%EC%B4%88&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "착금감록초",
@@ -99,11 +99,11 @@
       "verified": "Y",
       "note": "",
       "depth": 40000,
-      "stock": 23381,
-      "lowestQty": 1775,
+      "stock": 23196,
+      "lowestQty": 1740,
       "usage": "안정제 재료 (연금술사 110레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%EC%B0%A9%EA%B8%88%EA%B0%90%EB%A1%9D%EC%B4%88&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "설삼",
@@ -120,7 +120,7 @@
       "lowestQty": 2930,
       "usage": "푸른색가루 재료 (연금술사 80레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%EC%84%A4%EC%82%BC&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "바람꽃",
@@ -133,11 +133,11 @@
       "verified": "Y",
       "note": "",
       "depth": 70000,
-      "stock": 3906,
+      "stock": 4030,
       "lowestQty": 60,
       "usage": "검은색가루 재료 (연금술사 125레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%EB%B0%94%EB%9E%8C%EA%BD%83&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "동자삼",
@@ -148,13 +148,13 @@
       "revenue": 3880000,
       "margin": 2880000,
       "verified": "Y",
-      "note": "최저가는 7개 매물이에요. 물량 기준은 98,000",
-      "depth": 98000,
-      "stock": 1261,
-      "lowestQty": 7,
+      "note": "",
+      "depth": 97000,
+      "stock": 1961,
+      "lowestQty": 700,
       "usage": "검은색가루 재료 (연금술사 125레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%EB%8F%99%EC%9E%90%EC%82%BC&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "화염초 + 태양초",
@@ -167,11 +167,11 @@
       "verified": "Y",
       "note": "개당 최저가: 화염초 54,000, 태양초 96,900",
       "depth": 54000,
-      "stock": 26334,
+      "stock": 25706,
       "lowestQty": 300,
       "usage": "붉은색가루 재료 (전문연금술사 150레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%ED%99%94%EC%97%BC%EC%B4%88&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "설련화",
@@ -188,7 +188,7 @@
       "lowestQty": 33,
       "usage": "오색가루 재료 (전문연금술사 195레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%EC%84%A4%EB%A0%A8%ED%99%94&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "황금연꽃",
@@ -205,7 +205,7 @@
       "lowestQty": 392,
       "usage": "오색가루 재료 (전문연금술사 195레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%ED%99%A9%EA%B8%88%EC%97%B0%EA%BD%83&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     },
     {
       "item": "백련초",
@@ -218,11 +218,11 @@
       "verified": "Y",
       "note": "",
       "depth": 120000,
-      "stock": 6447,
+      "stock": 9147,
       "lowestQty": 70,
       "usage": "오색가루 재료 (전문연금술사 195레벨)",
       "link": "https://gerinee.com/trade?server=3&q=%EB%B0%B1%EB%A0%A8%EC%B4%88&sort=UNIT_PRICE",
-      "fetched_at": "2026-12-11 13:30 KST"
+      "fetched_at": "2026-12-11 13:47 KST"
     }
   ],
   "errors": []
